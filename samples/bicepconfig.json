@@ -1,4 +1,5 @@
 {
+  "extends": "../bicepconfig.json",
   "experimentalFeaturesEnabled": {
     "localDeploy": true,
     "ociEnabled": true
