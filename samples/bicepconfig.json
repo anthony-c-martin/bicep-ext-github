@@ -1,4 +1,7 @@
 {
+  "bicep": {
+    "version": "0.50.24"
+  },
   "experimentalFeaturesEnabled": {
     "localDeploy": true,
     "ociEnabled": true

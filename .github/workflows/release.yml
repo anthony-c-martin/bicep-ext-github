@@ -67,7 +67,7 @@ jobs:
       - name: Setup Bicep
         uses: anthony-c-martin/setup-bicep@v1
         with:
-          version: 0.45.6
+          root: samples
 
       - name: Build
         run: dotnet build
